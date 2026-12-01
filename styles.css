@@ -51,3 +51,5 @@
 .fitness-steps-unavailable{padding:16px;border-radius:12px;background:rgba(255,177,64,.09);border:1px solid rgba(255,177,64,.35);line-height:1.6}
 .fitness-steps-unavailable p{margin:6px 0 0;color:#cbd9eb}
 .fitness-before-list{padding-left:20px;line-height:1.8}
+.french-audio-toolbar{display:flex;gap:10px;flex-wrap:wrap;padding:12px;margin:12px 0;border:1px solid rgba(58,166,255,.35);border-radius:12px;background:rgba(10,37,68,.6)}
+.french-speak{margin:5px 0 5px 8px;padding:6px 10px;font-size:.82rem;white-space:nowrap}
