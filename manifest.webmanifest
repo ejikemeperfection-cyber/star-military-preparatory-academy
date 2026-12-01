@@ -1,1 +1,17 @@
-{"name":"Star Military Preparatory Academy","short_name":"Star Academy","description":"JAMB and NDA preparation learning platform","start_url":"./","display":"standalone","background_color":"#07111f","theme_color":"#081426","icons":[]}
+{
+  "name": "Star Military Preparatory Academy",
+  "short_name": "STAR Academy",
+  "description": "JAMB and NDA preparation learning platform",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#081426",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
