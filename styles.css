@@ -7,3 +7,6 @@
 
 /* French and fitness modules */
 .french-open{display:flex;justify-content:space-between;align-items:center;gap:12px;background:transparent;border:0;border-bottom:1px solid var(--line);padding:14px 4px;color:var(--text);cursor:pointer}.french-open small{display:block;color:var(--muted);margin-top:4px}.field{max-width:100%;padding:11px 12px;border-radius:8px;border:1px solid var(--line);background:#0b192a;color:var(--text)}.field-label{display:block;font-weight:600;margin:14px 0 8px}.table-wrap{overflow-x:auto;margin:14px 0}.table{width:100%;border-collapse:collapse}.table th,.table td{text-align:left;padding:10px;border-bottom:1px solid var(--line);font-size:13px}.list-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.list-row small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+
+/* Keep the full navigation reachable on shorter desktop screens */
+.sidebar{height:100vh;min-height:100vh;box-sizing:border-box;position:sticky;top:0;align-self:flex-start;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#29445f #091625}.sidebar-note{margin-top:24px;flex-shrink:0}.sidebar-bottom{flex-shrink:0;padding-bottom:8px}
