@@ -95,7 +95,7 @@ function fitness(){
  const log=state.fitnessLog||{},plan=Array.isArray(state.fitnessPlan)?state.fitnessPlan:[];
  const today=new Date().toISOString().slice(0,10),done=!!log[today];
  const selectedRaw=state.selectedFitnessExercise||plan[0]||null;
- const selected=selectedRaw&&(fitnessNormalise(selectedRaw.name)==='push up'||selectedRaw.slug==='push-up')?{...selectedRaw,customDemoUrl:'./assets/exercises/push-up-3d.webp'}:selectedRaw;
+ const selected=selectedRaw;
  const quick=[["Push-Up","CHEST · ARMS"],["Bodyweight Squat","LEGS · HIPS"],["Plank","CORE"],["Forward Lunge","LEGS · BALANCE"],["Pull-Up","BACK · ARMS"],["Dumbbell Curl","ARMS"],["Dumbbell Row","BACK"],["Glute Bridge","HIPS · CORE"],["Shoulder Press","SHOULDERS"],["Step-Up","LEGS · BALANCE"]];
  const quickHtml=quick.map(([name,focus])=>'<button type="button" class="fitness-library-item" data-fitness-library="'+escapeHtml(name)+'"><span class="fitness-library-thumb">'+(name==="Push-Up"?"↗":name==="Bodyweight Squat"?"▤":name==="Plank"?"━":name==="Forward Lunge"?"↘":name==="Pull-Up"?"↑":name==="Dumbbell Curl"?"↶":name==="Dumbbell Row"?"↔":name==="Glute Bridge"?"⌒":name==="Shoulder Press"?"⇧":"↟")+'</span><span><b>'+escapeHtml(name)+'</b><small>'+focus+'</small></span><span class="fitness-chevron">›</span></button>').join("");
  const savedHtml=plan.map((item,i)=>'<div class="fitness-plan-row"><button type="button" class="fitness-plan-name" data-fitness-view="'+i+'"><b>'+escapeHtml(item.name)+'</b><small>'+escapeHtml(item.bodyPart||item.category||"Exercise")+'</small></button><button type="button" class="fitness-remove" data-fitness-remove="'+i+'" aria-label="Remove '+escapeHtml(item.name)+'">×</button></div>').join("");
