@@ -1,14 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 286" role="img" aria-labelledby="title desc">
-<title id="title">Star Military Preparatory Academy emblem</title><desc id="desc">A gold star above a navy shield containing an open book, framed by laurel branches.</desc>
-<defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a8"/><stop offset=".48" stop-color="#e0b94f"/><stop offset="1" stop-color="#9b6a20"/></linearGradient><linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#173b62"/><stop offset="1" stop-color="#071426"/></linearGradient></defs>
-<g fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M52 90C20 118 23 177 65 218M204 90c32 28 29 87-13 128"/><path d="M48 119l-17-9m20 34-20-1m30 31-18 8m151-63 17-9m-20 34 20-1m-30 31 18 8"/>
-<path d="M128 12l13 25 28 4-20 20 5 28-26-13-26 13 5-28-20-20 28-4z" fill="url(#gold)"/>
-<path d="M45 83L128 66l83 17-8 113-75 69-75-69z" fill="url(#blue)"/>
-<path d="M54 91l74-15 74 15-7 101-67 61-67-61z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">STAR Military Preparatory Academy crest</title>
+<desc id="desc">A traditional navy and gold academy shield with a star, torch, open book and laurel branches.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1b5"/><stop offset=".42" stop-color="#d9ad48"/><stop offset="1" stop-color="#8a5b19"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#142f50"/><stop offset="1" stop-color="#050d1b"/></linearGradient>
+ <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#9ca9b9"/></linearGradient>
+</defs>
+<g fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-linejoin="round">
+ <path stroke-width="10" d="M119 135C49 192 59 330 151 405M393 135c70 57 60 195-32 270"/>
+ <g stroke-width="7">
+  <path d="m100 183-35-13 18 35m15 29-38-2 29 27m-4 28-35 11 37 18m6 22-31 24 42 8m280-187 35-13-18 35m-15 29 38-2-29 27m4 28 35 11-37 18m-6 22 31 24-42 8"/>
+ </g>
+ <path fill="url(#gold)" stroke-width="5" d="m256 24 16 34 38 5-28 27 7 38-33-18-33 18 7-38-28-27 38-5z"/>
+ <path fill="url(#navy)" stroke-width="12" d="M91 144 256 111l165 33-16 220-149 119-149-119z"/>
+ <path stroke-width="5" d="m108 158 148-29 148 29-14 198-134 108-134-108z"/>
 </g>
-<path d="M73 147q27-15 55 2v44q-28-17-55-2zm110 0q-27-15-55 2v44q28-17 55-2z" fill="#f3e5bd" stroke="#d7b56d" stroke-width="3" stroke-linejoin="round"/>
-<path d="M128 149v45" stroke="#b78a3b" stroke-width="3"/><path d="M82 157l29 5m-29 5 29 5m63-15-29 5m29 5-29 5" stroke="#45617e" stroke-width="2" fill="none"/>
-<path d="M78 213h100" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
-<text x="128" y="235" fill="#f6d77b" font-family="Arial,sans-serif" font-size="20" font-weight="800" letter-spacing="3" text-anchor="middle">STAR</text>
+<!-- Torch and flame -->
+<path d="M256 180c-29-29 4-43 0-69 31 25 38 48 0 69z" fill="url(#gold)" stroke="#f4d98b" stroke-width="4"/>
+<path d="M243 183h26l-5 43h-16z" fill="url(#gold)" stroke="#8c641f" stroke-width="3"/>
+<path d="M232 225h48l-8 13h-32z" fill="url(#gold)" stroke="#8c641f" stroke-width="3"/>
+<!-- Open book -->
+<path d="M145 264q55-24 111 8v77q-56-32-111-8zM367 264q-55-24-111 8v77q56-32 111-8z" fill="url(#silver)" stroke="url(#gold)" stroke-width="5" stroke-linejoin="round"/>
+<path d="M256 272v77m-94-65 63 14m-63 4 63 14m125-32-63 14m63 4-63 14" fill="none" stroke="#64758a" stroke-width="4" stroke-linecap="round"/>
+<!-- Ribbon -->
+<path d="M105 369q151 31 302 0l-9 61q-142 35-284 0z" fill="url(#navy)" stroke="url(#gold)" stroke-width="7"/>
+<path d="m105 378-43 16 44 43m301-59 43 16-44 43" fill="url(#navy)" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round"/>
+<text x="256" y="414" fill="#f2d27d" font-family="Georgia,serif" font-size="48" font-weight="bold" letter-spacing="7" text-anchor="middle">STAR</text>
+<text x="256" y="454" fill="#f2d27d" font-family="Arial,sans-serif" font-size="14" font-weight="bold" letter-spacing="2.2" text-anchor="middle">MILITARY PREPARATORY ACADEMY</text>
+<path d="m256 466 8 14-8 14-8-14z" fill="url(#gold)"/>
 </svg>
