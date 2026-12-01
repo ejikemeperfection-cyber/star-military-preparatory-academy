@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#081426"><meta name="description" content="A focused preparation hub for JAMB and Nigerian Defence Academy aspirants.">
+  <title>Star Military Preparatory Academy</title>
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">S</span><span><b>STAR ACADEMY</b><small>PREPARATION COMMAND</small></span></a>
+      <div class="side-label">LEARNING</div>
+      <nav>
+        <a href="#home" class="nav-link active" data-nav="home"><span>⌂</span> Overview</a>
+        <a href="#jamb" class="nav-link" data-nav="jamb"><span>▤</span> JAMB Preparation</a>
+        <a href="#nda" class="nav-link" data-nav="nda"><span>✦</span> NDA Preparation</a>
+        <a href="#computer-science" class="nav-link" data-nav="computer-science"><span>⌘</span> Computer Science Path</a>
+        <a href="#practice" class="nav-link" data-nav="practice"><span>◉</span> Practice Centre</a>
+      </nav>
+      <div class="side-label">YOUR PROGRESS</div>
+      <nav><a href="#planner" class="nav-link" data-nav="planner"><span>▦</span> Study Planner</a><a href="#progress" class="nav-link" data-nav="progress"><span>↗</span> Progress & Results</a></nav>
+      <div class="sidebar-note"><span class="live-dot"></span><div><b>YOUR MISSION</b><small>Prepare with consistency.<br>Build knowledge. Earn your place.</small></div></div>
+      <div class="sidebar-bottom">VERSION 1.0 · BUILT FOR YOUR FUTURE</div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">ACADEMY <span>/</span> <b id="crumb">OVERVIEW</b></div><div class="top-right"><span class="status-pill"><i></i> STUDY MODE</span><span class="avatar">S</span></div></header>
+      <div id="view" class="content" tabindex="-1"></div>
+      <footer>STAR MILITARY PREPARATORY ACADEMY <span>·</span> LEARN WITH PURPOSE</footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
