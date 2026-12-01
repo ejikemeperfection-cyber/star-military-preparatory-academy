@@ -41,3 +41,13 @@
 @media(max-width:650px){.fitness-dashboard-head{padding:11px}.fitness-online{font-size:0;padding:8px}.fitness-online i{width:9px;height:9px}.fitness-search-row{display:block}.fitness-mode-chip{display:none}.fitness-plan-search{margin:0}.fitness-search-submit{padding:9px}.fitness-plan-results{grid-template-columns:1fr}.fitness-selected-layout{grid-template-columns:1fr}.fitness-pose-image-wrap{height:240px}.fitness-guide-side{grid-template-columns:1fr}.fitness-library-list{grid-template-columns:repeat(2,minmax(0,1fr))}.fitness-guide-bottom{grid-template-columns:1fr}.fitness-bottom-strip{grid-template-columns:1fr}.fitness-footer-row{grid-template-columns:1fr}.fitness-current-heading{align-items:flex-start}.fitness-difficulty{font-size:7px}.fitness-exercise-viewer{padding:9px}}
 @media(max-width:420px){.fitness-library-list{grid-template-columns:1fr}.fitness-pose-grid{grid-template-columns:1fr}.fitness-pose-image-wrap{height:220px}.fitness-title-icon{width:40px;height:40px}.fitness-title-lockup h1{font-size:19px}}
 .fitness-pose-grid-real{grid-template-columns:minmax(0,1fr)!important}.fitness-pose-card-real .fitness-pose-image-wrap{height:auto;max-height:410px;min-height:220px;aspect-ratio:16/9;background:#f4f5f6}.fitness-pose-card-real .fitness-pose-image{width:100%;height:100%;object-fit:contain;aspect-ratio:16/9}.fitness-pose-card-real figcaption{background:#071e37}
+/* Written exercise instructions replace unavailable catalogue illustrations. */
+.fitness-written-guide{margin:18px 0;padding:20px;border:1px solid rgba(51,166,255,.42);border-radius:16px;background:linear-gradient(145deg,rgba(8,29,55,.96),rgba(5,15,32,.98));}
+.fitness-written-steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.fitness-written-steps li{display:flex;align-items:flex-start;gap:14px;padding:14px;border:1px solid rgba(70,151,230,.24);border-radius:12px;background:rgba(13,43,75,.58)}
+.fitness-step-number{flex:0 0 38px;height:38px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(145deg,#087bff,#0646a9);color:#fff;font-weight:800;letter-spacing:.04em}
+.fitness-written-steps li b{display:block;color:#70caff;font-size:.76rem;letter-spacing:.1em;margin:1px 0 5px}
+.fitness-written-steps li p{margin:0;line-height:1.65;color:#e5efff}
+.fitness-steps-unavailable{padding:16px;border-radius:12px;background:rgba(255,177,64,.09);border:1px solid rgba(255,177,64,.35);line-height:1.6}
+.fitness-steps-unavailable p{margin:6px 0 0;color:#cbd9eb}
+.fitness-before-list{padding-left:20px;line-height:1.8}
